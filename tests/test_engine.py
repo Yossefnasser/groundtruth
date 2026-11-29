@@ -1,4 +1,4 @@
-import pytest
+import pytest # type: ignore
 from groundtruth.models import (
     EvalConfig,
     GroundTruthDataset,

@@ -19,7 +19,7 @@ class RetrievalResult:
   
 @dataclass
 class EvalConfig:
-  metrices: list[str]  # List of evaluation metrics to be used
+  metrics: list[str]  # List of evaluation metrics to be used
   k_values: list[int]  # List of k values for metrics like Precision@k, Recall@k, etc.
   relevance_threshold: int = 1  # Minimum relevance score to consider a document as relevant
   aggregation: str = "macro"  # Method to aggregate scores across queries (e.g., mean, median)

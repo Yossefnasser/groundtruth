@@ -1,6 +1,6 @@
 from groundtruth.models import GroundTruthDataset, RetrievalResult, EvalConfig, EvalReport
 from groundtruth.validation import validate_and_align
-from groundtruth.metrics.mrr import reciprocal_rank as mrr
+from groundtruth.metrics.mrr import mrr
 from groundtruth.metrics.ndcg import ndcg_at_k
 from groundtruth.metrics.recall import recall_at_k
 
